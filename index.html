@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Render | 3D Generalist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AR</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Alex<span class="accent">Render</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="showreel.html" class="nav-link">Showreel</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle reveal-text">3D Generalist & Visual Artist</p>
+                <h1 class="hero-title">
+                    <span class="title-line reveal-text">Crafting Digital</span>
+                    <span class="title-line reveal-text">Worlds & <span class="accent">Visions</span></span>
+                </h1>
+                <p class="hero-description reveal-text">
+                    Transforming concepts into stunning 3D experiences. Specializing in modeling, 
+                    texturing, lighting, and rendering for film, games, and visualization.
+                </p>
+                <div class="hero-cta reveal-text">
+                    <a href="portfolio.html" class="btn btn-primary">
+                        <span>View Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="showreel.html" class="btn btn-outline">
+                        <span>Watch Reel</span>
+                        <i class="fas fa-play"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-shape shape-1"></div>
+                <div class="hero-shape shape-2"></div>
+                <div class="hero-shape shape-3"></div>
+                <div class="floating-cube">
+                    <div class="cube">
+                        <div class="face front"></div>
+                        <div class="face back"></div>
+                        <div class="face right"></div>
+                        <div class="face left"></div>
+                        <div class="face top"></div>
+                        <div class="face bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="featured section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Selected Work</span>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            </div>
+            <div class="featured-grid">
+                <article class="featured-card large" data-category="environment">
+                    <a href="project-detail.html?project=cyberpunk-city">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Cyberpunk City Environment">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-category">Environment Design</span>
+                            <h3 class="card-title">Cyberpunk City</h3>
+                            <p class="card-description">Futuristic urban environment with neon-lit streets</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="featured-card" data-category="character">
+                    <a href="project-detail.html?project=mech-warrior">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1635322966219-b75ed372eb01?w=600&q=80" alt="Mech Warrior Character">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-category">Character Design</span>
+                            <h3 class="card-title">Mech Warrior</h3>
+                            <p class="card-description">Armored combat suit design</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="featured-card" data-category="product">
+                    <a href="project-detail.html?project=luxury-watch">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Luxury Watch Visualization">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-category">Product Viz</span>
+                            <h3 class="card-title">Luxury Watch</h3>
+                            <p class="card-description">High-end product visualization</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+            <div class="section-cta">
+                <a href="portfolio.html" class="btn btn-outline">
+                    <span>View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">What I <span class="accent">Do</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="skill-title">3D Modeling</h3>
+                    <p class="skill-description">Creating detailed models from hard-surface to organic forms using industry-standard tools.</p>
+                    <ul class="skill-tools">
+                        <li>Maya</li>
+                        <li>Blender</li>
+                        <li>ZBrush</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="skill-title">Texturing</h3>
+                    <p class="skill-description">Crafting realistic materials and textures that bring models to life.</p>
+                    <ul class="skill-tools">
+                        <li>Substance Painter</li>
+                        <li>Mari</li>
+                        <li>Photoshop</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="skill-title">Lighting</h3>
+                    <p class="skill-description">Setting mood and atmosphere through cinematic lighting techniques.</p>
+                    <ul class="skill-tools">
+                        <li>Arnold</li>
+                        <li>V-Ray</li>
+                        <li>Cycles</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="skill-title">Animation</h3>
+                    <p class="skill-description">Bringing characters and objects to life with fluid motion.</p>
+                    <ul class="skill-tools">
+                        <li>Maya</li>
+                        <li>Houdini</li>
+                        <li>After Effects</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients/Collaboration Section -->
+    <section class="clients section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Collaborations</span>
+                <h2 class="section-title">Trusted By <span class="accent">Industry Leaders</span></h2>
+            </div>
+            <div class="clients-marquee">
+                <div class="marquee-track">
+                    <div class="marquee-content">
+                        <span class="client-logo">Netflix</span>
+                        <span class="client-logo">Ubisoft</span>
+                        <span class="client-logo">EA Games</span>
+                        <span class="client-logo">Sony Pictures</span>
+                        <span class="client-logo">Nike</span>
+                        <span class="client-logo">Apple</span>
+                        <span class="client-logo">Netflix</span>
+                        <span class="client-logo">Ubisoft</span>
+                        <span class="client-logo">EA Games</span>
+                        <span class="client-logo">Sony Pictures</span>
+                        <span class="client-logo">Nike</span>
+                        <span class="client-logo">Apple</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Let's Create Something <span class="accent">Amazing</span></h2>
+                <p class="cta-description">Have a project in mind? I'd love to hear about it.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <span>Get In Touch</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">Alex<span class="accent">Render</span></a>
+                    <p class="footer-tagline">Creating digital worlds, one pixel at a time.</p>
+                </div>
+                <nav class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="showreel.html">Showreel</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="ArtStation"><i class="fab fa-artstation"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex Render. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

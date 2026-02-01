@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail | Alex Render - 3D Generalist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AR</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Alex<span class="accent">Render</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="showreel.html" class="nav-link">Showreel</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <header class="project-hero">
+        <div class="project-hero-image">
+            <img id="hero-image" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80" alt="Project Hero">
+            <div class="project-hero-overlay"></div>
+        </div>
+        <div class="project-hero-content">
+            <div class="container">
+                <a href="portfolio.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Portfolio</span>
+                </a>
+                <span class="project-category" id="project-category">Environment Design</span>
+                <h1 class="project-title" id="project-title">Cyberpunk City</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Content -->
+    <section class="project-content section">
+        <div class="container">
+            <div class="project-grid">
+                <!-- Project Info Sidebar -->
+                <aside class="project-sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Info</h3>
+                        <div class="info-item">
+                            <span class="info-label">Client</span>
+                            <span class="info-value" id="project-client">Personal Project</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Role</span>
+                            <span class="info-value" id="project-role">3D Artist / Designer</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Duration</span>
+                            <span class="info-value" id="project-duration">4 Weeks</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Year</span>
+                            <span class="info-value" id="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="project-info-card">
+                        <h3>Tools Used</h3>
+                        <ul class="tools-list" id="project-tools">
+                            <li><i class="fas fa-cube"></i> Maya</li>
+                            <li><i class="fas fa-palette"></i> Substance Painter</li>
+                            <li><i class="fas fa-lightbulb"></i> Arnold Renderer</li>
+                            <li><i class="fas fa-film"></i> After Effects</li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Project Main Content -->
+                <div class="project-main">
+                    <div class="project-description">
+                        <h2>About the Project</h2>
+                        <p id="project-description">
+                            This project explores a dystopian future where towering megastructures dominate the skyline, 
+                            and neon lights pierce through the perpetual haze. The goal was to create an immersive 
+                            environment that tells a story of technological advancement and urban decay.
+                        </p>
+                        <p id="project-description-2">
+                            Every detail, from the rain-slicked streets to the holographic advertisements, was carefully 
+                            crafted to evoke a sense of both wonder and unease. The lighting plays a crucial role in 
+                            establishing mood, with contrasting warm and cool tones creating visual tension.
+                        </p>
+                    </div>
+
+                    <div class="project-challenges">
+                        <h2>Challenges & Solutions</h2>
+                        <div class="challenge-item">
+                            <div class="challenge-icon">
+                                <i class="fas fa-city"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Scale & Detail Balance</h4>
+                                <p>Maintaining visual interest at both macro and micro levels required a modular approach 
+                                   to asset creation, allowing for efficient iteration while preserving quality.</p>
+                            </div>
+                        </div>
+                        <div class="challenge-item">
+                            <div class="challenge-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Atmospheric Lighting</h4>
+                                <p>Achieving the iconic cyberpunk atmosphere required extensive experimentation with 
+                                   volumetric lighting and fog to create depth and mood.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section class="project-gallery section">
+        <div class="container">
+            <h2 class="gallery-title">Project Gallery</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80" alt="Gallery Image 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&q=80" alt="Gallery Image 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600&q=80" alt="Gallery Image 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80" alt="Gallery Image 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600&q=80" alt="Gallery Image 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="Lightbox Image">
+        </div>
+    </div>
+
+    <!-- Project Navigation -->
+    <section class="project-nav">
+        <a href="project-detail.html?project=ancient-temple" class="project-nav-item prev">
+            <span class="nav-label"><i class="fas fa-arrow-left"></i> Previous Project</span>
+            <span class="nav-title">Ancient Temple</span>
+        </a>
+        <a href="project-detail.html?project=mech-warrior" class="project-nav-item next">
+            <span class="nav-label">Next Project <i class="fas fa-arrow-right"></i></span>
+            <span class="nav-title">Mech Warrior</span>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">Alex<span class="accent">Render</span></a>
+                    <p class="footer-tagline">Creating digital worlds, one pixel at a time.</p>
+                </div>
+                <nav class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="showreel.html">Showreel</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="ArtStation"><i class="fab fa-artstation"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex Render. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/project-detail.js"></script>
+</body>
+</html>

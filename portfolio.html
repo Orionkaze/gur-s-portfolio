@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Alex Render - 3D Generalist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AR</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Alex<span class="accent">Render</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="showreel.html" class="nav-link">Showreel</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <span class="page-tag">My Work</span>
+            <h1 class="page-title">Portfolio</h1>
+            <p class="page-description">A curated collection of 3D projects spanning environments, characters, products, and visual effects.</p>
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">
+                    <span>All Projects</span>
+                    <span class="count">12</span>
+                </button>
+                <button class="filter-btn" data-filter="environment">
+                    <span>Environments</span>
+                    <span class="count">4</span>
+                </button>
+                <button class="filter-btn" data-filter="character">
+                    <span>Characters</span>
+                    <span class="count">3</span>
+                </button>
+                <button class="filter-btn" data-filter="product">
+                    <span>Products</span>
+                    <span class="count">3</span>
+                </button>
+                <button class="filter-btn" data-filter="vfx">
+                    <span>VFX</span>
+                    <span class="count">2</span>
+                </button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Environment Projects -->
+                <article class="portfolio-item" data-category="environment">
+                    <a href="project-detail.html?project=cyberpunk-city">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Cyberpunk City">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Environment</span>
+                            <h3 class="item-title">Cyberpunk City</h3>
+                            <p class="item-tools">Maya, Substance, Arnold</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="character">
+                    <a href="project-detail.html?project=mech-warrior">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1635322966219-b75ed372eb01?w=600&q=80" alt="Mech Warrior">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Character</span>
+                            <h3 class="item-title">Mech Warrior</h3>
+                            <p class="item-tools">ZBrush, Maya, Substance</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="product">
+                    <a href="project-detail.html?project=luxury-watch">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Luxury Watch">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Product</span>
+                            <h3 class="item-title">Luxury Watch</h3>
+                            <p class="item-tools">Blender, Cycles</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="environment">
+                    <a href="project-detail.html?project=ancient-temple">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80" alt="Ancient Temple">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Environment</span>
+                            <h3 class="item-title">Ancient Temple</h3>
+                            <p class="item-tools">Unreal Engine, Quixel</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="vfx">
+                    <a href="project-detail.html?project=particle-storm">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=600&q=80" alt="Particle Storm">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">VFX</span>
+                            <h3 class="item-title">Particle Storm</h3>
+                            <p class="item-tools">Houdini, Nuke</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="character">
+                    <a href="project-detail.html?project=alien-creature">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=600&q=80" alt="Alien Creature">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Character</span>
+                            <h3 class="item-title">Alien Creature</h3>
+                            <p class="item-tools">ZBrush, Mari, V-Ray</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="product">
+                    <a href="project-detail.html?project=sports-car">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80" alt="Sports Car">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Product</span>
+                            <h3 class="item-title">Sports Car</h3>
+                            <p class="item-tools">Alias, VRED</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="environment">
+                    <a href="project-detail.html?project=space-station">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=80" alt="Space Station">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Environment</span>
+                            <h3 class="item-title">Space Station</h3>
+                            <p class="item-tools">Maya, Arnold</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="vfx">
+                    <a href="project-detail.html?project=fluid-simulation">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Fluid Simulation">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">VFX</span>
+                            <h3 class="item-title">Fluid Simulation</h3>
+                            <p class="item-tools">Houdini, Mantra</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="character">
+                    <a href="project-detail.html?project=fantasy-knight">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1599690925058-90e1a0b56154?w=600&q=80" alt="Fantasy Knight">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Character</span>
+                            <h3 class="item-title">Fantasy Knight</h3>
+                            <p class="item-tools">ZBrush, Marvelous</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="product">
+                    <a href="project-detail.html?project=headphones">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80" alt="Premium Headphones">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Product</span>
+                            <h3 class="item-title">Premium Headphones</h3>
+                            <p class="item-tools">Blender, Substance</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="portfolio-item" data-category="environment">
+                    <a href="project-detail.html?project=underwater-world">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80" alt="Underwater World">
+                            <div class="item-overlay">
+                                <span class="view-project">
+                                    <i class="fas fa-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-category">Environment</span>
+                            <h3 class="item-title">Underwater World</h3>
+                            <p class="item-tools">Maya, V-Ray</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">Alex<span class="accent">Render</span></a>
+                    <p class="footer-tagline">Creating digital worlds, one pixel at a time.</p>
+                </div>
+                <nav class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="showreel.html">Showreel</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="ArtStation"><i class="fab fa-artstation"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex Render. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

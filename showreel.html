@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showreel | Alex Render - 3D Generalist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">AR</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Alex<span class="accent">Render</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="showreel.html" class="nav-link active">Showreel</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <span class="page-tag">Demo Reel</span>
+            <h1 class="page-title">Showreel</h1>
+            <p class="page-description">Watch my latest demo reel showcasing the best of my 3D work across various disciplines.</p>
+        </div>
+    </header>
+
+    <!-- Main Showreel Section -->
+    <section class="showreel-main section">
+        <div class="container">
+            <div class="video-container main-reel">
+                <div class="video-wrapper">
+                    <div class="video-placeholder" id="main-video-placeholder">
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1920&q=80" alt="Showreel Thumbnail">
+                        <div class="play-overlay">
+                            <button class="play-btn" aria-label="Play showreel">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <span class="play-text">Watch Showreel 2024</span>
+                        </div>
+                        <div class="video-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>3:24</span>
+                        </div>
+                    </div>
+                    <iframe 
+                        id="main-video"
+                        src="" 
+                        data-src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1"
+                        title="Showreel 2024"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        style="display: none;">
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <h2>Showreel 2024</h2>
+                    <p>A compilation of my best work from 2023-2024, featuring environments, characters, product visualization, and VFX.</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-calendar"></i> Released January 2024</span>
+                        <span><i class="fas fa-eye"></i> HD Quality</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breakdown Reels Section -->
+    <section class="breakdown-reels section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Behind the Scenes</span>
+                <h2 class="section-title">Breakdown <span class="accent">Reels</span></h2>
+            </div>
+            
+            <div class="reels-grid">
+                <div class="reel-card">
+                    <div class="reel-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Environment Breakdown">
+                        <div class="reel-overlay">
+                            <button class="reel-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <span class="reel-duration">2:15</span>
+                    </div>
+                    <div class="reel-info">
+                        <h3>Cyberpunk City Breakdown</h3>
+                        <p>Step-by-step breakdown of the modeling, texturing, and lighting process.</p>
+                        <span class="reel-category">Environment</span>
+                    </div>
+                </div>
+
+                <div class="reel-card">
+                    <div class="reel-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1635322966219-b75ed372eb01?w=600&q=80" alt="Character Breakdown">
+                        <div class="reel-overlay">
+                            <button class="reel-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <span class="reel-duration">3:45</span>
+                    </div>
+                    <div class="reel-info">
+                        <h3>Mech Warrior Sculpting</h3>
+                        <p>ZBrush sculpting timelapse and texturing workflow overview.</p>
+                        <span class="reel-category">Character</span>
+                    </div>
+                </div>
+
+                <div class="reel-card">
+                    <div class="reel-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=600&q=80" alt="VFX Breakdown">
+                        <div class="reel-overlay">
+                            <button class="reel-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <span class="reel-duration">1:58</span>
+                    </div>
+                    <div class="reel-info">
+                        <h3>Particle Storm FX</h3>
+                        <p>Houdini particle simulation and compositing breakdown.</p>
+                        <span class="reel-category">VFX</span>
+                    </div>
+                </div>
+
+                <div class="reel-card">
+                    <div class="reel-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Product Visualization">
+                        <div class="reel-overlay">
+                            <button class="reel-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <span class="reel-duration">2:30</span>
+                    </div>
+                    <div class="reel-info">
+                        <h3>Product Viz Lighting</h3>
+                        <p>Studio lighting techniques for high-end product visualization.</p>
+                        <span class="reel-category">Product</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archive Section -->
+    <section class="reel-archive section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Past Work</span>
+                <h2 class="section-title">Previous <span class="accent">Reels</span></h2>
+            </div>
+
+            <div class="archive-list">
+                <div class="archive-item">
+                    <div class="archive-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=300&q=80" alt="Showreel 2023">
+                    </div>
+                    <div class="archive-info">
+                        <h3>Showreel 2023</h3>
+                        <p>Highlights from my work in 2022-2023, featuring film and game projects.</p>
+                    </div>
+                    <div class="archive-meta">
+                        <span class="duration"><i class="fas fa-clock"></i> 2:48</span>
+                        <button class="btn btn-small btn-outline archive-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                            <span>Watch</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="archive-item">
+                    <div class="archive-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&q=80" alt="Showreel 2022">
+                    </div>
+                    <div class="archive-info">
+                        <h3>Showreel 2022</h3>
+                        <p>Early career highlights and breakthrough projects.</p>
+                    </div>
+                    <div class="archive-meta">
+                        <span class="duration"><i class="fas fa-clock"></i> 2:15</span>
+                        <button class="btn btn-small btn-outline archive-play" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                            <span>Watch</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="video-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close video">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-video">
+                <iframe 
+                    id="modal-iframe"
+                    src=""
+                    title="Video"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">Alex<span class="accent">Render</span></a>
+                    <p class="footer-tagline">Creating digital worlds, one pixel at a time.</p>
+                </div>
+                <nav class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="showreel.html">Showreel</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="ArtStation"><i class="fab fa-artstation"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alex Render. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
